@@ -49,24 +49,71 @@ const instructions = {
     <p>
       This study aims to contribute to our understanding of how people make
       decisions between alternatives based on available information and how
-      they learn to use such information in their decision making.
+      they learn to use such information in their decision making. We do not
+      disclose the specific hypotheses in advance, as they could influence
+      your answers; after the study, we will gladly explain them on request.
+    </p>
+
+    <h3>Course and Duration of the Study</h3>
+
+    <p>
+      During the experiment, you will decide which side effect will affect a
+      fictional patient after consuming a multivitamin containing certain
+      chemicals. At first, you will receive feedback after each answer; in
+      the final part, you will also rate how confident you are in your
+      answer. At the start, you will give your age and sex; at the end, you
+      will answer two short questions. The whole study takes about 25 to 30
+      minutes and runs in full-screen mode.
+    </p>
+
+    <p>
+      To take part, you need a computer with a stable internet connection.
+      Please complete the study in a quiet environment where nothing will
+      disturb you throughout. Only people aged 18 or over may take part.
+    </p>
+  `,
+  
+  info2: `
+    <h2>Study Information</h2>
+    <hr>
+
+    <h3>Compensation</h3>
+
+    <p>
+      For taking part, you will receive partial credit in the course
+      "Vybraná témata z psychologie a psycholingvistiky" ("Selected Topics in
+      Psychology and Psycholinguistics", ABO700887). You confirm your
+      participation with a screenshot that you take at the end of the
+      experiment or, alternatively, with the email address that you may
+      provide at the start.
+    </p>
+
+    <h3>Risks and Benefits</h3>
+
+    <p>
+      Participation carries no risks beyond those of ordinary computer work.
+      The task may at times be demanding on attention. You may stop at any
+      time. The direct benefit to you is the credit towards the requirements
+      of the course named above. Your answers will contribute to a better
+      understanding of learning and decision making.
     </p>
 
     <h3>What Data Will Be Collected</h3>
   
     <p>
-      During the experiment, you will decide which side effect will affect a
-      fictional patient after consuming a multivitamin containing certain
-      chemicals. We will record your decisions, response times, how confident
-      you are in your answers, your answers to the final questions, basic
-      demographic information (age and sex) and technical information about
-      your browser (browser type and version, operating system, window size).
-      If you provide your email address, we will use it solely to confirm your
-      participation within LABELS.
+      We will record your decisions, response times, how confident you are in
+      your answers, your answers to the final questions about the nature of
+      the experiment, basic demographic information (age and sex) and
+      technical information about your browser (browser type and version,
+      operating system, window size). If you provide your email address, we will
+      use it solely to confirm your participation for the course "Vybraná témata
+      z psychologie a psycholingvistiky" ("Selected Topics in Psychology and
+      Psycholinguistics"). You may leave out the email address (type "x") and
+      take part completely anonymously.
     </p>
   `,
   
-  info2: `
+  info3: `
     <h2>Study Information</h2>
     <hr>
 
@@ -95,7 +142,7 @@ const instructions = {
     </p>
   `,
 
-  info3: `
+  info4: `
     <h2>Study Information</h2>
     <hr>
 
@@ -109,7 +156,9 @@ const instructions = {
       purposes of the research and scientific record keeping, but for no less
       than 10 years following completion of the project. Email addresses will
       be deleted once we have passed the confirmation of your participation to
-      the LABELS lecturers.
+      the lecturers of the course "Vybraná témata z psychologie a
+      psycholingvistiky" ("Selected Topics in Psychology and
+      Psycholinguistics").
     </p>
     
     <h3>Legal Basis for Data Processing</h3>
@@ -126,7 +175,7 @@ const instructions = {
     </p>
   `,
   
-  info4: `
+  info5: `
     <h2>Study Information</h2>
     <hr>
     
@@ -202,7 +251,8 @@ const instructions = {
     <p>
       Please enter your email address, or type "x" to participate anonymously.
       We will use the email address solely to confirm your participation
-      within LABELS:
+      for the course "Vybraná témata z psychologie a psycholingvistiky"
+      ("Selected Topics in Psychology and Psycholinguistics"):
     </p>
   `,
 
@@ -332,7 +382,10 @@ const instructions = {
   `,
 
   farewell: `
-    <h2>Thank You for Participating in the Diagnostic Decision-Making Study [catlas\u200D-02]</h2>
+    <h2>
+      Thank You for Participating in the Diagnostic Decision-Making Study
+      [catlas\u200D-02]
+    </h2>
     <hr>
     
     <p>

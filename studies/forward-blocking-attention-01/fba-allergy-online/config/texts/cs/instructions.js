@@ -50,24 +50,68 @@ const instructions = {
     <p>
       Tato studie si klade za cíl přispět k pochopení toho, jak se lidé
       rozhodují mezi alternativami na základě poskytnutých informací a jak
-      se učí tyto informace při svém rozhodování využívat.
+      se učí tyto informace při svém rozhodování využívat. Konkrétní hypotézy
+      předem nesdělujeme, protože by mohly ovlivnit vaše odpovědi; po skončení
+      studie vám je na požádání rádi vysvětlíme.
+    </p>
+
+    <h3>Průběh a délka studie</h3>
+
+    <p>
+      Během experimentu budete rozhodovat, kterým nežádoucím účinkem bude
+      trpět fiktivní pacient po pozření multivitamínu obsahujícího určité
+      chemikálie. Po každé odpovědi zpočátku dostanete zpětnou vazbu,
+      v závěrečné části budete navíc hodnotit, nakolik jste si svou odpovědí
+      jistý/á. Na začátku uvedete svůj věk a pohlaví, na konci odpovíte na dvě
+      krátké otázky. Celá studie trvá zhruba 25 až 30 minut a probíhá v režimu
+      celé obrazovky.
+    </p>
+
+    <p>
+      K účasti potřebujete počítač se stabilním připojením k internetu.
+      Studii prosím vyplňujte v klidném prostředí, kde vás po celou dobu
+      nebude nic rušit. Účastnit se mohou pouze osoby, kterým je alespoň
+      18 let.
+    </p>
+  `,
+  
+  info2: `
+    <h2>Informace o výzkumu</h2>
+    <hr>
+
+    <h3>Odměna</h3>
+
+    <p>
+      Za účast získáte částečný kredit v rámci předmětu „Vybraná témata
+      z psychologie a psycholingvistiky" (ABO700887). Účast potvrdíte snímkem
+      obrazovky, který na konci experimentu pořídíte, případně e-mailovou
+      adresou, kterou můžete na začátku uvést.
+    </p>
+
+    <h3>Rizika a přínosy</h3>
+
+    <p>
+      Účast nepřináší žádná rizika nad rámec běžné práce s počítačem. Úloha
+      může být místy náročná na pozornost. Účast můžete kdykoli ukončit.
+      Přímý přínos pro vás je odměna v podobě splnění podmínek výše
+      uvedeného předmětu. Vaše odpovědi přispějí k lepšímu porozumění učení
+      a rozhodování.
     </p>
 
     <h3>Jaká data budou sbírána</h3>
   
     <p>
-      Během experimentu budete rozhodovat, kterým nežádoucím účinkem bude
-      trpět fiktivní pacient po pozření multivitamínu obsahujícího určité
-      chemikálie. Budeme zaznamenávat vaše rozhodnutí, reakční časy, míru
-      jistoty ve vaše odpovědi, odpovědi na závěrečné otázky, základní
-      demografické údaje (věk a pohlaví) a technické údaje o vašem
-      prohlížeči (typ a verze prohlížeče, operační systém, velikost okna).
-      Pokud uvedete svůj e-mail, použijeme jej výhradně k potvrzení vaší
-      účasti v rámci LABELS.
+      Budeme zaznamenávat vaše rozhodnutí, reakční časy, míru jistoty ve vaše
+      odpovědi, odpovědi na závěrečné otázky o povaze experimentu, základní
+      demografické údaje (věk a pohlaví) a technické údaje o vašem prohlížeči (typ a verze
+      prohlížeče, operační systém, velikost okna). Pokud uvedete svůj e-mail,
+      použijeme jej výhradně k potvrzení vaší účasti v rámci plnění předmětu
+      „Vybraná témata z psychologie a psycholingvistiky". E-mail můžete
+      vynechat (napsat „x") a účastnit se zcela anonymně.
     </p>
   `,
   
-  info2: `
+  info3: `
     <h2>Informace o výzkumu</h2>
     <hr>
 
@@ -95,7 +139,7 @@ const instructions = {
     </p>
   `,
   
-  info3: `
+  info4: `
     <h2>Informace o výzkumu</h2>
     <hr>
 
@@ -107,8 +151,8 @@ const instructions = {
       zabezpečených serverech Psychologického ústavu Akademie věd ČR po dobu
       nezbytnou pro splnění účelu výzkumu a archivaci vědeckých výsledků,
       nejméně však po dobu 10 let od ukončení projektu. E-mailové adresy
-      budou smazány neprodleně po potvrzení o vaší účasti vyučujícím v rámci
-      LABELS.
+      budou smazány neprodleně po potvrzení o vaší účasti vyučujícím
+      předmětu „Vybraná témata z psychologie a psycholingvistiky".
     </p>
     
     <h3>Právní základ zpracování údajů</h3>
@@ -123,7 +167,7 @@ const instructions = {
     </p>
   `,
   
-  info4: `
+  info5: `
     <h2>Informace o výzkumu</h2>
     <hr>
     
@@ -194,7 +238,8 @@ const instructions = {
     
     <p>
       Zadejte prosím svůj e-mail nebo napište „x" pro zcela anonymní účast.
-      E-mail použijeme výhradně k potvrzení vaší účasti v rámci LABELS:
+      E-mail použijeme výhradně k potvrzení vaší účasti v rámci plnění
+      předmětu „Vybraná témata z psychologie a psycholingvistiky":
     </p>
   `,
 
@@ -317,17 +362,21 @@ const instructions = {
     
     <p>
       K vyjádření míry jistoty ve svou volbu po každé odpovědi zvolíte hodnotu
-      od <b>1 („Nejsem si vůbec jistý/á")</b> do <b>10 („Jsem si velmi jistý/á")</b>.
+      od <b>1 („Nejsem si vůbec jistý/á")</b> do
+      <b>10 („Jsem si velmi jistý/á")</b>.
     </p>
   `,
 
   farewell: `
-    <h2>Děkujeme za účast ve studii diagnostického rozhodování [catlas\u200D-02]</h2>
+    <h2>
+      Děkujeme za účast ve studii diagnostického rozhodování [catlas\u200D-02]
+    </h2>
     <hr>
     
     <p>
-      Aby vám účast ve studii mohla být uznána v rámci LABELS, pořiďte
-      screenshot této stránky, který bude sloužit jako potvrzení účasti.
+      Aby vám účast ve studii mohla být uznána v rámci plnění předmětu
+      „Vybraná témata z psychologie a psycholingvistiky", pořiďte screenshot
+      této stránky, který bude sloužit jako potvrzení účasti.
     </p>
     
     <p>

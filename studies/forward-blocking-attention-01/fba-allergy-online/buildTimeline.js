@@ -85,7 +85,7 @@ function buildTimeline({
   
   // ── Information about the study ────────────────────────────────────────────
   timeline.push(
-    ...[1, 2, 3, 4].map(i => makeInstructionTrial({
+    ...[1, 2, 3, 4, 5].map(i => makeInstructionTrial({
       html:        texts.instructions[`info${i}`],
       buttonText:  texts.continueText,
       maxDuration: times.maxInstructionDuration,
