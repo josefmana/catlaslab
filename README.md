@@ -16,14 +16,17 @@ and SR Research Experiment Builder.
 
 ## Repository structure
 
-/studies/
-  <group>/              # Individual studies
-    <experiment>/       # Individual experiments
-/common/
-  stimuli/              # Common stimuli
-  components/           # Reusable building blocks (e.g., trial logic)
-/deploy/
-  package_for_jatos.sh  # Deployment configs for JATOS
+```
+studies/
+└── <group>/              # Individual studies
+  └── <experiment>/       # Individual experiments
+common/
+├── stimuli/              # Common stimuli
+├── components/           # Reusable building blocks (e.g., trial logic)
+└── jspsych/              # jsPsych core and plugins
+deploy/
+└── package_for_jatos.sh  # Deployment configs for JATOS
+```
 
 ## Design principles
 

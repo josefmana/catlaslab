@@ -24,17 +24,17 @@ Release notes for each build are at the end of this file.
 
 ```
 fba-allergy-online/
-├── index.html          entry point; loads everything below and starts jsPsych
-├── buildTimeline.js    experiment-specific timeline
+├── index.html          # entry point; loads everything below and starts jsPsych
+├── buildTimeline.js    # experiment-specific timeline
 └── config/
-    ├── lang.js         LANG = "cs" or "en" (decides texts and stimulus folders)
-    ├── features.js     optional sections (e-mail, demography)
-    ├── blocks.js       blocks per stage (pre-registered: 10, 8, 6, 6)
-    ├── timing.js       trial and screen time limits (pre-registered)
-    ├── images.js       tutorial images paths
-    ├── stimuli.js      cue and outcome images paths, and their labels
-    ├── settings.js     bundles the above for buildTimeline
-    └── texts/<LANG>/   ui.js, instructions.js, tutorials.js, debrief.js
+    ├── lang.js         # LANG = "cs" or "en" (decides texts and stimulus folders)
+    ├── features.js     # optional sections (e-mail, demography)
+    ├── blocks.js       # blocks per stage (pre-registered: 10, 8, 6, 6)
+    ├── timing.js       # trial and screen time limits (pre-registered)
+    ├── images.js       # tutorial images paths
+    ├── stimuli.js      # cue and outcome images paths, and their labels
+    ├── settings.js     # bundles the above for buildTimeline
+    └── texts/<LANG>/   # ui.js, instructions.js, tutorials.js, debrief.js
 ```
 
 Shared code lives outside this folder: trial factories and helpers in
@@ -86,10 +86,10 @@ grep 'const LANG' config/lang.js
 
 # 2. build; ALWAYS pass the study name, it becomes the JATOS study title and the
 #    study's assets folder on the server (reused name collides with an older build)
-bash ../../../deploy/package_for_jatos.sh index.html fba-allergy-online-02 ~/Desktop/jatos_export
+bash ../../../deploy/package_for_jatos.sh index.html fba-allergy-online-02 ../
 
 # 3. checksum for the release notes
-shasum -a 256 ~/Desktop/jatos_export/fba-allergy-online-02.jzip
+shasum -a 256 ../fba-allergy-online-02.jzip
 ```
 
 The script must end with `All assets resolved. Bundle is ready for JATOS import.`
@@ -165,21 +165,28 @@ works as deployed; upgrading to a consistent jsPsych 8 set is planned for
 
 ### fba-allergy-online-02 (pre-registered replication)
 
-- Tag, commit, `.jzip` SHA-256, `jatos.version`, data collection dates: **to be
-  filled in at release**.
+- Tag `fba-allergy-online-02`. The `.jzip` attached to the release was built
+  from commit `0e3c277` (the bundled files are unchanged at the tag); SHA-256
+  `ffa1580a8ef54be142b7af1c6a0f6c40358c477b9af5c64cf9e3f8dfdb4bbf51`.
+- JATOS 3.11.3 (`jatos.version`) on mindprobe.eu; data collection from
+  30 November 2026.
 - Language: Czech (`LANG = "cs"`). Recruitment: LABELS participant pool, Charles
   University.
-- Design unchanged from the pilot: blocks 10, 8, 6, 6; 60 s per trial, 1.5 s
-  feedback, 0.5 s between trials, 180 s per instruction screen; outcome positions
-  and randomisation as in the pilot.
+- Design as in the pilot: blocks 10, 8, 6, 6; 60 s per learning trial, 1.5 s
+  feedback, 0.5 s between trials; outcome positions and randomisation as in the
+  pilot.
 - Changes since `fba-allergy-online-01`:
   - two-part debrief: (a) prior participation (`prior_knowledge`), (b) guess of
     what was tested (`prior_guess`), both compulsory; new field `timed_out`;
   - complete data back-up as the JATOS result file `jspsych-data.json`;
   - consent can be declined; declining aborts the JATOS run, which deletes its
     data; the consent screen has no time limit;
-  - information shown in four screens, rewritten for the ethics committee
-    application (data sharing via `{catlasr}`, e-mail handling, withdrawal);
+  - time limits: test trials end after 60 s unless both the choice and the
+    confidence rating are given (pilot: no limit; its longest test trial took
+    41.8 s); instruction and debriefing screens end after 180 s (pilot: 120 s);
+  - information shown in five screens, as approved by the ethics committee
+    (procedure and duration, course credit, risks and benefits, data sharing
+    via `{catlasr}`, e-mail handling, withdrawal);
   - welcome screen states the expected duration (about 25 to 30 minutes), the
     need for a stable connection and a quiet environment;
   - demography fields start empty and are required;
